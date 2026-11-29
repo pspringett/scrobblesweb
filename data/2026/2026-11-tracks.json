@@ -2164,5 +2164,35 @@
         "artist": "Phoebe Bridgers",
         "album": "Lost Weekend",
         "track": "Lost Weekend (Reprise)"
+    },
+    {
+        "datetime": "2026-11-29 13:36:19",
+        "artist": "Lucinda Williams",
+        "album": "World's Gone Wrong",
+        "track": "Freedom Speaks"
+    },
+    {
+        "datetime": "2026-11-29 13:40:28",
+        "artist": "Lucinda Williams",
+        "album": "World's Gone Wrong",
+        "track": "Low Life"
+    },
+    {
+        "datetime": "2026-11-29 13:44:53",
+        "artist": "Lucinda Williams",
+        "album": "World's Gone Wrong",
+        "track": "We've Come Too Far To Turn Around"
+    },
+    {
+        "datetime": "2026-11-29 13:49:53",
+        "artist": "Lucinda Williams",
+        "album": "World's Gone Wrong",
+        "track": "So Much Trouble In The World (feat. Mavis Staples)"
+    },
+    {
+        "datetime": "2026-11-29 13:54:30",
+        "artist": "Lucinda Williams",
+        "album": "World's Gone Wrong",
+        "track": "How Much Did You Get for Your Soul"
     }
 ]
