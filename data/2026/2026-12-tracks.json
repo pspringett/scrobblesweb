@@ -34,5 +34,71 @@
         "artist": "U2",
         "album": "Carnaval De Luz",
         "track": "If The World Is At War We Better Not Be"
+    },
+    {
+        "datetime": "2026-12-01 16:08:30",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Six Shot Morning"
+    },
+    {
+        "datetime": "2026-12-01 16:13:27",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Marianne"
+    },
+    {
+        "datetime": "2026-12-01 16:17:14",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Mimesis"
+    },
+    {
+        "datetime": "2026-12-01 16:21:07",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Happy For You"
+    },
+    {
+        "datetime": "2026-12-01 16:24:56",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Demolition"
+    },
+    {
+        "datetime": "2026-12-01 16:28:17",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Tongue"
+    },
+    {
+        "datetime": "2026-12-01 16:31:32",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "One Man"
+    },
+    {
+        "datetime": "2026-12-01 16:36:31",
+        "artist": "Fontaines D.c., Rosal\u00eda",
+        "album": "Dopamine Chamber",
+        "track": "Where Is Gone?"
+    },
+    {
+        "datetime": "2026-12-01 16:41:48",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "You Miss Me"
+    },
+    {
+        "datetime": "2026-12-01 16:45:24",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Japan"
+    },
+    {
+        "datetime": "2026-12-01 16:48:39",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Intimate"
     }
 ]
