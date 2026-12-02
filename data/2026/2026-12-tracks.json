@@ -100,5 +100,41 @@
         "artist": "Fontaines D.c.",
         "album": "Dopamine Chamber",
         "track": "Intimate"
+    },
+    {
+        "datetime": "2026-12-02 17:51:02",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Silencio"
+    },
+    {
+        "datetime": "2026-12-02 17:53:41",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "The Mirror Maker (Rosal\u00eda)"
+    },
+    {
+        "datetime": "2026-12-02 17:58:14",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Superficiality"
+    },
+    {
+        "datetime": "2026-12-02 18:01:55",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Street of Dreams"
+    },
+    {
+        "datetime": "2026-12-02 18:05:50",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Midnight Sunshine"
+    },
+    {
+        "datetime": "2026-12-02 18:09:35",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "La Reina"
     }
 ]
