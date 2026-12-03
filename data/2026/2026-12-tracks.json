@@ -136,5 +136,17 @@
         "artist": "U2",
         "album": "Carnaval De Luz",
         "track": "La Reina"
+    },
+    {
+        "datetime": "2026-12-03 14:50:47",
+        "artist": "Hayden",
+        "album": "The Recent Past",
+        "track": "This Beautiful Day"
+    },
+    {
+        "datetime": "2026-12-03 14:54:26",
+        "artist": "Hayden",
+        "album": "The Recent Past",
+        "track": "Bombs Away"
     }
 ]
