@@ -226,5 +226,29 @@
         "artist": "Fontaines D.c.",
         "album": "Dopamine Chamber",
         "track": "Happy For You"
+    },
+    {
+        "datetime": "2026-12-04 21:50:59",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Silencio"
+    },
+    {
+        "datetime": "2026-12-04 21:53:36",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "The Greatest Show On Earth"
+    },
+    {
+        "datetime": "2026-12-04 21:59:11",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Glorify"
+    },
+    {
+        "datetime": "2026-12-04 22:02:50",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Midnight Sunshine"
     }
 ]
