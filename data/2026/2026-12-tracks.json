@@ -274,5 +274,47 @@
         "artist": "The Belair Lip Bombs",
         "album": "Again",
         "track": "Back Of My Hand"
+    },
+    {
+        "datetime": "2026-12-05 15:59:31",
+        "artist": "Hayden",
+        "album": "The Recent Past",
+        "track": "This Beautiful Day"
+    },
+    {
+        "datetime": "2026-12-05 16:03:12",
+        "artist": "Hayden",
+        "album": "The Recent Past",
+        "track": "Bombs Away"
+    },
+    {
+        "datetime": "2026-12-05 16:06:10",
+        "artist": "Hayden",
+        "album": "The Recent Past",
+        "track": "Stardust Or Avalon"
+    },
+    {
+        "datetime": "2026-12-05 16:10:54",
+        "artist": "Hayden",
+        "album": "The Recent Past",
+        "track": "Outta Nashville"
+    },
+    {
+        "datetime": "2026-12-05 16:14:53",
+        "artist": "Hayden",
+        "album": "The Recent Past",
+        "track": "Field Of Lovers"
+    },
+    {
+        "datetime": "2026-12-05 16:16:38",
+        "artist": "Hayden",
+        "album": "The Recent Past",
+        "track": "Come For Us"
+    },
+    {
+        "datetime": "2026-12-05 16:21:03",
+        "artist": "Hayden",
+        "album": "The Recent Past",
+        "track": "Small Town Airport Restaurant"
     }
 ]
