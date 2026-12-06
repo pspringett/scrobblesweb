@@ -370,5 +370,23 @@
         "artist": "The Fall",
         "album": "Perverted By Language",
         "track": "I Feel Voxish"
+    },
+    {
+        "datetime": "2026-12-06 23:10:42",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Hexen Definitive / Strife Knot"
+    },
+    {
+        "datetime": "2026-12-06 23:18:02",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Go (Carnaval De Luz)"
+    },
+    {
+        "datetime": "2026-12-06 23:20:27",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "La Reina"
     }
 ]
