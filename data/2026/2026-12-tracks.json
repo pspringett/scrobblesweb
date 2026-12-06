@@ -334,5 +334,41 @@
         "artist": "Hayden",
         "album": "The Recent Past",
         "track": "You're The Only Reason"
+    },
+    {
+        "datetime": "2026-12-06 22:30:18",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Eat Y'Self Fitter"
+    },
+    {
+        "datetime": "2026-12-06 22:37:05",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Neighbourhood of Infinity"
+    },
+    {
+        "datetime": "2026-12-06 22:39:46",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Garden"
+    },
+    {
+        "datetime": "2026-12-06 22:48:28",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Hotel Bloedel"
+    },
+    {
+        "datetime": "2026-12-06 22:52:17",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Smile"
+    },
+    {
+        "datetime": "2026-12-06 22:57:27",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "I Feel Voxish"
     }
 ]
