@@ -436,5 +436,35 @@
         "artist": "Fontaines D.c., Rosal\u00eda",
         "album": "Dopamine Chamber",
         "track": "Where Is Gone?"
+    },
+    {
+        "datetime": "2026-12-07 22:28:14",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Japan"
+    },
+    {
+        "datetime": "2026-12-07 22:31:29",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "Intimate"
+    },
+    {
+        "datetime": "2026-12-07 22:37:41",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Smile"
+    },
+    {
+        "datetime": "2026-12-07 22:42:52",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "I Feel Voxish"
+    },
+    {
+        "datetime": "2026-12-07 22:47:12",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Tempo House"
     }
 ]
