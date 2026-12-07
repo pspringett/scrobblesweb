@@ -424,5 +424,17 @@
         "artist": "U2",
         "album": "Carnaval De Luz",
         "track": "Midnight Sunshine"
+    },
+    {
+        "datetime": "2026-12-07 22:14:21",
+        "artist": "Fontaines D.c.",
+        "album": "Dopamine Chamber",
+        "track": "One Man"
+    },
+    {
+        "datetime": "2026-12-07 22:19:21",
+        "artist": "Fontaines D.c., Rosal\u00eda",
+        "album": "Dopamine Chamber",
+        "track": "Where Is Gone?"
     }
 ]
