@@ -544,5 +544,35 @@
         "artist": "U2",
         "album": "Carnaval De Luz",
         "track": "Street of Dreams"
+    },
+    {
+        "datetime": "2026-12-09 21:59:03",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Coward's Way"
+    },
+    {
+        "datetime": "2026-12-09 22:02:54",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "As It Happens"
+    },
+    {
+        "datetime": "2026-12-09 22:07:59",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Mother Tongue"
+    },
+    {
+        "datetime": "2026-12-09 22:11:29",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Eat Y'Self Fitter"
+    },
+    {
+        "datetime": "2026-12-09 22:18:07",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Neighbourhood of Infinity"
     }
 ]
