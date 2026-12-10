@@ -610,5 +610,41 @@
         "artist": "The Fall",
         "album": "Perverted By Language",
         "track": "The Man Whose Head Expanded"
+    },
+    {
+        "datetime": "2026-12-10 22:52:48",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Go (Carnaval De Luz)"
+    },
+    {
+        "datetime": "2026-12-10 22:55:12",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "La Reina"
+    },
+    {
+        "datetime": "2026-12-10 22:59:45",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Street of Dreams"
+    },
+    {
+        "datetime": "2026-12-10 23:03:41",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "The Mirror Maker (Rosal\u00eda)"
+    },
+    {
+        "datetime": "2026-12-10 23:08:12",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Superficiality"
+    },
+    {
+        "datetime": "2026-12-10 23:11:54",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "If The World Is At War We Better Not Be"
     }
 ]
