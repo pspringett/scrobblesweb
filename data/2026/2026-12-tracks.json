@@ -664,5 +664,41 @@
         "artist": "Fenne Lily",
         "album": "Win Win",
         "track": "Sleeping"
+    },
+    {
+        "datetime": "2026-12-11 17:39:03",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Wild Swan"
+    },
+    {
+        "datetime": "2026-12-11 17:43:46",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Permanent Sleep"
+    },
+    {
+        "datetime": "2026-12-11 17:47:48",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "A Year Past July"
+    },
+    {
+        "datetime": "2026-12-11 17:51:27",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "The Betting & Gaming Act 1964"
+    },
+    {
+        "datetime": "2026-12-11 17:55:04",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Do We Party?"
+    },
+    {
+        "datetime": "2026-12-11 18:01:12",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Eat Y'Self Fitter"
     }
 ]
