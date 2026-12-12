@@ -730,5 +730,29 @@
         "artist": "The Fall",
         "album": "Perverted By Language",
         "track": "Hotel Bloedel"
+    },
+    {
+        "datetime": "2026-12-12 16:22:45",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Sense of Fondness"
+    },
+    {
+        "datetime": "2026-12-12 16:27:11",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Hail Ye"
+    },
+    {
+        "datetime": "2026-12-12 16:30:28",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Again and Again"
+    },
+    {
+        "datetime": "2026-12-12 16:34:33",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "From Side to Side (version)"
     }
 ]
