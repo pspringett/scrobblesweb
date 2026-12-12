@@ -754,5 +754,47 @@
         "artist": "Lowlife",
         "album": "Permanent Sleep/Rain (Re-Mastered)",
         "track": "From Side to Side (version)"
+    },
+    {
+        "datetime": "2026-12-12 16:46:07",
+        "artist": "Cocteau Twins",
+        "album": "Treasure",
+        "track": "Aloysius"
+    },
+    {
+        "datetime": "2026-12-12 16:49:38",
+        "artist": "Cocteau Twins",
+        "album": "Treasure",
+        "track": "Pandora (For Cindy)"
+    },
+    {
+        "datetime": "2026-12-12 16:55:30",
+        "artist": "Echo & the Bunnymen",
+        "album": "Apples For Isaac",
+        "track": "Lab Rats Ran"
+    },
+    {
+        "datetime": "2026-12-12 16:58:47",
+        "artist": "Echo & the Bunnymen",
+        "album": "Apples For Isaac",
+        "track": "Take Me By The Hand"
+    },
+    {
+        "datetime": "2026-12-12 17:02:21",
+        "artist": "Echo & the Bunnymen",
+        "album": "Apples For Isaac",
+        "track": "An Unstoppable Force"
+    },
+    {
+        "datetime": "2026-12-12 17:05:35",
+        "artist": "Echo & the Bunnymen",
+        "album": "Apples For Isaac",
+        "track": "The Light That Surrounds You"
+    },
+    {
+        "datetime": "2026-12-12 17:09:16",
+        "artist": "Echo & the Bunnymen",
+        "album": "Apples For Isaac",
+        "track": "I'll Be Your Sunshine"
     }
 ]
