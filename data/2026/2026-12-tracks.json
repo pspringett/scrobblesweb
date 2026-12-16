@@ -1030,5 +1030,53 @@
         "artist": "Westside Cowboy",
         "album": "It Goes On",
         "track": "Kick Stones (The Boys)"
+    },
+    {
+        "datetime": "2026-12-16 16:55:48",
+        "artist": "Fontaines D.C.",
+        "album": "Dopamine Chamber",
+        "track": "Marianne"
+    },
+    {
+        "datetime": "2026-12-16 16:59:35",
+        "artist": "Fontaines D.C.",
+        "album": "Dopamine Chamber",
+        "track": "Mimesis"
+    },
+    {
+        "datetime": "2026-12-16 17:03:28",
+        "artist": "Fontaines D.C.",
+        "album": "Dopamine Chamber",
+        "track": "Happy For You"
+    },
+    {
+        "datetime": "2026-12-16 17:07:17",
+        "artist": "Fontaines D.C.",
+        "album": "Dopamine Chamber",
+        "track": "Demolition"
+    },
+    {
+        "datetime": "2026-12-16 17:11:27",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Coward's Way"
+    },
+    {
+        "datetime": "2026-12-16 17:15:23",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "As It Happens"
+    },
+    {
+        "datetime": "2026-12-16 17:20:28",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Mother Tongue"
+    },
+    {
+        "datetime": "2026-12-16 17:23:44",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Wild Swan"
     }
 ]
