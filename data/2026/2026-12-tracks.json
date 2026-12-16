@@ -1102,5 +1102,17 @@
         "artist": "Haircut 100",
         "album": "Boxing The Compass",
         "track": "Raincloud"
+    },
+    {
+        "datetime": "2026-12-16 21:46:53",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Silencio"
+    },
+    {
+        "datetime": "2026-12-16 21:49:30",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "The Greatest Show On Earth"
     }
 ]
