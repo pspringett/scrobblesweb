@@ -1180,5 +1180,41 @@
         "artist": "Emma Swift",
         "album": "The Resurrection Game",
         "track": "Signing Off With Love"
+    },
+    {
+        "datetime": "2026-12-17 22:27:14",
+        "artist": "Emma Swift",
+        "album": "The Resurrection Game",
+        "track": "Going Where The Lonely Go"
+    },
+    {
+        "datetime": "2026-12-17 22:32:06",
+        "artist": "Emma Swift",
+        "album": "The Resurrection Game",
+        "track": "The Resurrection Game"
+    },
+    {
+        "datetime": "2026-12-17 22:37:32",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Neighbourhood of Infinity"
+    },
+    {
+        "datetime": "2026-12-17 22:40:14",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Garden"
+    },
+    {
+        "datetime": "2026-12-17 22:48:57",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Hotel Bloedel"
+    },
+    {
+        "datetime": "2026-12-17 22:52:46",
+        "artist": "The Fall",
+        "album": "Perverted By Language",
+        "track": "Smile"
     }
 ]
