@@ -1216,5 +1216,59 @@
         "artist": "The Fall",
         "album": "Perverted By Language",
         "track": "Smile"
+    },
+    {
+        "datetime": "2026-12-19 15:51:17",
+        "artist": "Champion Trees",
+        "album": "A Duck's Water Off My Back",
+        "track": "Richard 2"
+    },
+    {
+        "datetime": "2026-12-19 15:54:28",
+        "artist": "Champion Trees",
+        "album": "A Duck's Water Off My Back",
+        "track": "Higher Taste"
+    },
+    {
+        "datetime": "2026-12-19 15:57:45",
+        "artist": "Champion Trees",
+        "album": "A Duck's Water Off My Back",
+        "track": "C. Market, Rondebosch Park"
+    },
+    {
+        "datetime": "2026-12-19 16:01:25",
+        "artist": "Champion Trees",
+        "album": "A Duck's Water Off My Back",
+        "track": "Not a Numbers Guy"
+    },
+    {
+        "datetime": "2026-12-19 16:03:42",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Reflections of I"
+    },
+    {
+        "datetime": "2026-12-19 16:09:02",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Coward's Way"
+    },
+    {
+        "datetime": "2026-12-19 16:12:58",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "As It Happens"
+    },
+    {
+        "datetime": "2026-12-19 16:18:04",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Mother Tongue"
+    },
+    {
+        "datetime": "2026-12-19 16:21:19",
+        "artist": "Lowlife",
+        "album": "Permanent Sleep/Rain (Re-Mastered)",
+        "track": "Wild Swan"
     }
 ]
