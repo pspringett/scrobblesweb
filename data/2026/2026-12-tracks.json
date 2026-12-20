@@ -1288,5 +1288,29 @@
         "artist": "The Fall",
         "album": "Perverted By Language",
         "track": "Hexen Definitive / Strife Knot"
+    },
+    {
+        "datetime": "2026-12-20 15:53:44",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "I Can See The Future"
+    },
+    {
+        "datetime": "2026-12-20 16:00:47",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Dig"
+    },
+    {
+        "datetime": "2026-12-20 16:06:59",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Waking Up"
+    },
+    {
+        "datetime": "2026-12-20 16:10:44",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Birds"
     }
 ]
