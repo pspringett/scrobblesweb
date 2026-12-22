@@ -1450,5 +1450,29 @@
         "artist": "Sennen",
         "album": "New Quiet",
         "track": "Waves"
+    },
+    {
+        "datetime": "2026-12-22 15:55:58",
+        "artist": "Phoebe Bridgers",
+        "album": "Lost Weekend",
+        "track": "As Above"
+    },
+    {
+        "datetime": "2026-12-22 16:00:31",
+        "artist": "Phoebe Bridgers",
+        "album": "Lost Weekend",
+        "track": "Lost Parade"
+    },
+    {
+        "datetime": "2026-12-22 16:01:28",
+        "artist": "Phoebe Bridgers",
+        "album": "Lost Weekend",
+        "track": "Liberty Tree"
+    },
+    {
+        "datetime": "2026-12-22 16:04:46",
+        "artist": "Phoebe Bridgers",
+        "album": "Lost Weekend",
+        "track": "The Outside"
     }
 ]
