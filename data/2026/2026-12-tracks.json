@@ -1420,5 +1420,35 @@
         "artist": "Sennen",
         "album": "New Quiet",
         "track": "I Can See The Future"
+    },
+    {
+        "datetime": "2026-12-22 15:23:28",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Waking Up"
+    },
+    {
+        "datetime": "2026-12-22 15:27:13",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Birds"
+    },
+    {
+        "datetime": "2026-12-22 15:34:39",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Here It Comes"
+    },
+    {
+        "datetime": "2026-12-22 15:39:03",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Today's The Day"
+    },
+    {
+        "datetime": "2026-12-22 15:44:18",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Waves"
     }
 ]
