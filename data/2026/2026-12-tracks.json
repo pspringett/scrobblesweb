@@ -1512,18 +1512,6 @@
         "track": "wildin blues"
     },
     {
-        "datetime": "2026-12-23 23:22:21",
-        "artist": "JT and the Clouds",
-        "album": "The City's Hot Yeah The City's Hot",
-        "track": "wildin blues"
-    },
-    {
-        "datetime": "2026-12-23 23:23:53",
-        "artist": "JT and the Clouds",
-        "album": "The City's Hot Yeah The City's Hot",
-        "track": "wildin blues"
-    },
-    {
         "datetime": "2026-12-24 13:42:45",
         "artist": "JT and the Clouds",
         "album": "The City's Hot Yeah The City's Hot",
@@ -1536,19 +1524,7 @@
         "track": "Mountain Man"
     },
     {
-        "datetime": "2026-12-24 13:47:57",
-        "artist": "JT and the Clouds",
-        "album": "The City's Hot Yeah The City's Hot",
-        "track": "Mountain Man"
-    },
-    {
         "datetime": "2026-12-24 13:50:44",
-        "artist": "JT and the Clouds",
-        "album": "The City's Hot Yeah The City's Hot",
-        "track": "Clouds Ain't Heavy"
-    },
-    {
-        "datetime": "2026-12-24 13:53:24",
         "artist": "JT and the Clouds",
         "album": "The City's Hot Yeah The City's Hot",
         "track": "Clouds Ain't Heavy"
@@ -1558,12 +1534,6 @@
         "artist": "JT and the Clouds",
         "album": "The City's Hot Yeah The City's Hot",
         "track": "Martial Art Not a Sport"
-    },
-    {
-        "datetime": "2026-12-24 13:56:54",
-        "artist": "JT and the Clouds",
-        "album": "The City's Hot Yeah The City's Hot",
-        "track": "fine and free"
     },
     {
         "datetime": "2026-12-24 13:58:42",
@@ -1576,5 +1546,71 @@
         "artist": "JT and the Clouds",
         "album": "The City's Hot Yeah The City's Hot",
         "track": "Little King"
+    },
+    {
+        "datetime": "2026-12-24 14:04:41",
+        "artist": "JT and the Clouds",
+        "album": "The City's Hot Yeah The City's Hot",
+        "track": "Corn Liquor"
+    },
+    {
+        "datetime": "2026-12-24 14:07:10",
+        "artist": "JT and the Clouds",
+        "album": "The City's Hot Yeah The City's Hot",
+        "track": "Corn Liquor"
+    },
+    {
+        "datetime": "2026-12-24 14:09:38",
+        "artist": "JT and the Clouds",
+        "album": "The City's Hot Yeah The City's Hot",
+        "track": "You Can't Go Home Again Yes You Can No You Can't"
+    },
+    {
+        "datetime": "2026-12-24 14:12:24",
+        "artist": "JT Nero",
+        "album": "Mountains/Forests",
+        "track": "Mountains, Forests"
+    },
+    {
+        "datetime": "2026-12-24 14:14:34",
+        "artist": "JT Nero",
+        "album": "Mountains/Forests",
+        "track": "Mountains, Forests"
+    },
+    {
+        "datetime": "2026-12-24 14:16:34",
+        "artist": "JT Nero",
+        "album": "Mountains/Forests",
+        "track": "Mi Salvador"
+    },
+    {
+        "datetime": "2026-12-24 14:19:04",
+        "artist": "JT Nero",
+        "album": "Mountains/Forests",
+        "track": "Mi Salvador"
+    },
+    {
+        "datetime": "2026-12-24 14:21:25",
+        "artist": "JT Nero",
+        "album": "Mountains/Forests",
+        "track": "Lowlanders"
+    },
+    {
+        "datetime": "2026-12-24 14:22:53",
+        "artist": "JT Nero",
+        "album": "Mountains/Forests",
+        "track": "Lowlanders"
+    },
+    {
+        "datetime": "2026-12-24 14:24:05",
+        "artist": "JT Nero",
+        "album": "Mountains/Forests",
+        "track": "Roll Tide"
+    },
+    {
+        "datetime": "2026-12-24 14:26:04",
+        "artist": "JT Nero",
+        "album": "Mountains/Forests",
+        "track": "Roll Tide"
     }
 ]
