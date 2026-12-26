@@ -1630,5 +1630,23 @@
         "artist": "Lime Garden",
         "album": "Maybe Not Tonight",
         "track": "Lifestyle"
+    },
+    {
+        "datetime": "2026-12-26 13:24:07",
+        "artist": "Echo & the Bunnymen",
+        "album": "Apples For Isaac",
+        "track": "Brussels Is Haunted"
+    },
+    {
+        "datetime": "2026-12-26 13:27:31",
+        "artist": "Echo & the Bunnymen",
+        "album": "Apples For Isaac",
+        "track": "Can't Be Sold"
+    },
+    {
+        "datetime": "2026-12-26 13:30:41",
+        "artist": "Echo & the Bunnymen",
+        "album": "Apples For Isaac",
+        "track": "An Unstoppable Force"
     }
 ]
