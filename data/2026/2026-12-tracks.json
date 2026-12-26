@@ -1648,5 +1648,47 @@
         "artist": "Echo & the Bunnymen",
         "album": "Apples For Isaac",
         "track": "An Unstoppable Force"
+    },
+    {
+        "datetime": "2026-12-26 13:37:07",
+        "artist": "Echo & the Bunnymen",
+        "album": "Apples For Isaac",
+        "track": "Lab Rats Ran"
+    },
+    {
+        "datetime": "2026-12-26 13:40:42",
+        "artist": "David Bowie",
+        "album": "Diamond Dogs (2016 Remaster)",
+        "track": "Future Legend (2016 Remaster)"
+    },
+    {
+        "datetime": "2026-12-26 13:41:43",
+        "artist": "David Bowie",
+        "album": "Diamond Dogs (2016 Remaster)",
+        "track": "Diamond Dogs (2016 Remaster)"
+    },
+    {
+        "datetime": "2026-12-26 13:47:51",
+        "artist": "David Bowie",
+        "album": "Diamond Dogs (2016 Remaster)",
+        "track": "Sweet Thing (2016 Remaster)"
+    },
+    {
+        "datetime": "2026-12-26 13:51:31",
+        "artist": "David Bowie",
+        "album": "Diamond Dogs (2016 Remaster)",
+        "track": "Candidate (2016 Remaster)"
+    },
+    {
+        "datetime": "2026-12-26 13:54:13",
+        "artist": "David Bowie",
+        "album": "Diamond Dogs (2016 Remaster)",
+        "track": "Sweet Thing (Reprise) [2016 Remaster]"
+    },
+    {
+        "datetime": "2026-12-26 13:56:46",
+        "artist": "David Bowie",
+        "album": "Diamond Dogs (2016 Remaster)",
+        "track": "Rebel Rebel (2016 Remaster)"
     }
 ]
