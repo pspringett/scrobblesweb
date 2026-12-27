@@ -1690,5 +1690,23 @@
         "artist": "David Bowie",
         "album": "Diamond Dogs (2016 Remaster)",
         "track": "Rebel Rebel (2016 Remaster)"
+    },
+    {
+        "datetime": "2026-12-27 11:35:00",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "I Can See The Future"
+    },
+    {
+        "datetime": "2026-12-27 11:42:04",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Dig"
+    },
+    {
+        "datetime": "2026-12-27 11:46:18",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Waking Up"
     }
 ]
