@@ -1768,5 +1768,29 @@
         "artist": "Sennen",
         "album": "New Quiet",
         "track": "Waves"
+    },
+    {
+        "datetime": "2026-12-29 21:23:47",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Silencio"
+    },
+    {
+        "datetime": "2026-12-29 21:26:26",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "The Greatest Show On Earth"
+    },
+    {
+        "datetime": "2026-12-29 21:32:01",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Glorify"
+    },
+    {
+        "datetime": "2026-12-29 21:35:40",
+        "artist": "U2",
+        "album": "Carnaval De Luz",
+        "track": "Midnight Sunshine"
     }
 ]
