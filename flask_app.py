@@ -299,8 +299,8 @@ def api_albums_rolling12(year: int, month: int, use_rank:  bool = False) -> Resp
             elif current[label] < prev[label]:
                 # The count has gone down.  note that this_month cannot be None, because the
                 # rolling 12 month code is only called when there is data for the current month.  
-                #this_month = load_a_month_data(year, month)
-                this_month = load_this_month_data()
+                this_month = load_a_month_data(year, month)
+                # this_month = load_this_month_data()
                 if label not in this_month:
                     # Simple case, the number of listens has gone down and it hasn't been listened 
                     # to this month.  
