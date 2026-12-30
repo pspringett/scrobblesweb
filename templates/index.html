@@ -671,17 +671,30 @@
 
       // RankUp changes the entry to green.
       if (mode === "rolling12") {
-        if (album.rank_change == 0) {
-          label.className = "row-label";
-        } else if (album.rank_change == 1) {
-          label.className = "row-label up";
-        } else if (album.rank_change == 2) {
-          label.className = "row-label down";          
-        } else if (album.rank_change == 3) {
-          label.className = "row-label net_up";          
-        } else {
-          label.className = "row-label net_down";          
+
+        // Highlight the text part if this album was played in the actual current month (
+        // indicated by a rank of greater than 10).
+
+        if (album.rank_change >= 10) {
+          label.className = "row-label net_down";
+          album.rank_change = album.rank_change - 10;
+        } 
+        else
+        {   
+          label.className = "row-label";     
+          //if (album.rank_change == 0) {
+          //  label.className = "row-label";
+          //} else if (album.rank_change == 1) {
+          //  label.className = "row-label up";
+          //} else if (album.rank_change == 2) {
+          //  label.className = "row-label down";          
+          //} else if (album.rank_change == 3) {
+          //  label.className = "row-label net_up";          
+          //} else {
+          //  label.className = "row-label net_down";          
+          // }
         }
+
       }
       else
       {
@@ -722,6 +735,7 @@
       const fill = document.createElement("div");
 
       if (mode === "rolling12") {
+
         if (album.rank_change == 0) {
           fill.className = "row-bar-fill";
         } else if (album.rank_change == 1) {

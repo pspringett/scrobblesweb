@@ -283,7 +283,8 @@ def api_albums_rolling12(year: int, month: int, use_rank:  bool = False) -> Resp
             prev_rank = prev_ranks.get(label)
             rank_change: Optional[int] = (prev_rank - rank) if prev_rank is not None else None
         else:
-            rank_change = calculate_rank_change(current, prev, label, year, month)
+            # rank_change = calculate_rank_change(current, prev, label, year, month)
+            rank_change = calculate_rank_change2(current, prev, label, year, month)
 
         albums.append({
             "label": label,
@@ -297,7 +298,7 @@ def api_albums_rolling12(year: int, month: int, use_rank:  bool = False) -> Resp
     return jsonify({"year": year, "month": month, "albums": albums})
 
 
-def calculate_rank_change(current: Counter[str], prev: Counter[str], label: str, year: int, month: int) -> Optional[int]:
+def calculate_rank_change(current: Counter[str], prev: Counter[str], label: str, year: int, month: int) -> int:
         # For the rolling 12 month we determine the following rank_changes
         # rank_change = 0 Count has not changed
         # rank_change = 1 Count has increased
@@ -326,6 +327,51 @@ def calculate_rank_change(current: Counter[str], prev: Counter[str], label: str,
                 # is a net down.    
                 rank_change = 4
         # rank_change: Optional[int] = (current[label] - prev[label]) if label in prev else 1
+        return rank_change
+
+def calculate_rank_change2(current: Counter[str], prev: Counter[str], label: str, year: int, month: int) -> int:
+        """
+        Just for the rolling 12 month view, cCompared to the previous 12 months we rank as follows.
+
+           rank_change = 0 Count has not changed
+           rank_change = 1 Count has increased
+           rank-change = 2 Count has decreased
+           rank-change = 4 is still used to indicate that count has decreaed if it has been played in the 
+           current viewing month (so when viewing the last 12 months that end in July and it has been played
+           in july but the count has till gone down then we identify that specifically.
+
+
+        But then when compared with the actual current month we indicate whether that album has been played.
+        in the current month.  We do this by adding 10 to the rank.
+        """
+        rank_change = 0
+        if  current[label] > prev[label]:
+            # Simple case of the count going up.  This could be a net up (more listens 
+            # this month, than dropped off the twelth month ago), but currently we are
+            # not distinguishing that.
+            rank_change = 1
+
+        elif current[label] < prev[label]:
+            # The count has gone down.  note that this_month cannot be None, because the
+            # rolling 12 month code is only called when there is data for the current month.  
+            latest_month = load_a_month_data(year, month)
+            # this_month = load_this_month_data()
+            if label not in latest_month:
+                # Simple case, the number of listens has gone down and it hasn't been listened 
+                # to this month.  
+                rank_change = 2
+                # print(f"Decrease for {label}")
+            else:
+                # We have listened to it this month, but the count as still gone down. So this
+                # is a net down.    
+                rank_change = 4
+        # rank_change: Optional[int] = (current[label] - prev[label]) if label in prev else 1
+
+        # Determine if it has been played in the current month.            
+        this_month = load_this_month_data()
+        if label in this_month:
+            rank_change += 10
+
         return rank_change
 
 
