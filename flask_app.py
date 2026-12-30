@@ -283,34 +283,7 @@ def api_albums_rolling12(year: int, month: int, use_rank:  bool = False) -> Resp
             prev_rank = prev_ranks.get(label)
             rank_change: Optional[int] = (prev_rank - rank) if prev_rank is not None else None
         else:
-            # For the rolling 12 month we determine the following rank_changes
-            # rank_change = 0 Count has not changed
-            # rank_change = 1 Count has increased
-            # rank-change = 2 Count has decreased
-            # rank_change = 3 there has been a net increase (not coded)
-            # rank_change = 4 there has been a net decrease
-            rank_change = 0
-            if  current[label] > prev[label]:
-                # Simple case of the count going up.  This could be a net up (more listens 
-                # this month, than dropped off the twelth month ago), but currently we are
-                # not distinguishing that.
-                rank_change = 1
-
-            elif current[label] < prev[label]:
-                # The count has gone down.  note that this_month cannot be None, because the
-                # rolling 12 month code is only called when there is data for the current month.  
-                this_month = load_a_month_data(year, month)
-                # this_month = load_this_month_data()
-                if label not in this_month:
-                    # Simple case, the number of listens has gone down and it hasn't been listened 
-                    # to this month.  
-                    rank_change = 2
-                    # print(f"Decrease for {label}")
-                else:
-                    # We have listened to it this month, but the count as still gone down. So this
-                    # is a net down.    
-                    rank_change = 4
-            # rank_change: Optional[int] = (current[label] - prev[label]) if label in prev else 1
+            rank_change = calculate_rank_change(current, prev, label, year, month)
 
         albums.append({
             "label": label,
@@ -322,6 +295,38 @@ def api_albums_rolling12(year: int, month: int, use_rank:  bool = False) -> Resp
         })
 
     return jsonify({"year": year, "month": month, "albums": albums})
+
+
+def calculate_rank_change(current: Counter[str], prev: Counter[str], label: str, year: int, month: int) -> Optional[int]:
+        # For the rolling 12 month we determine the following rank_changes
+        # rank_change = 0 Count has not changed
+        # rank_change = 1 Count has increased
+        # rank-change = 2 Count has decreased
+        # rank_change = 3 there has been a net increase (not coded)
+        # rank_change = 4 there has been a net decrease
+        rank_change = 0
+        if  current[label] > prev[label]:
+            # Simple case of the count going up.  This could be a net up (more listens 
+            # this month, than dropped off the twelth month ago), but currently we are
+            # not distinguishing that.
+            rank_change = 1
+
+        elif current[label] < prev[label]:
+            # The count has gone down.  note that this_month cannot be None, because the
+            # rolling 12 month code is only called when there is data for the current month.  
+            this_month = load_a_month_data(year, month)
+            # this_month = load_this_month_data()
+            if label not in this_month:
+                # Simple case, the number of listens has gone down and it hasn't been listened 
+                # to this month.  
+                rank_change = 2
+                # print(f"Decrease for {label}")
+            else:
+                # We have listened to it this month, but the count as still gone down. So this
+                # is a net down.    
+                rank_change = 4
+        # rank_change: Optional[int] = (current[label] - prev[label]) if label in prev else 1
+        return rank_change
 
 
 @app.route("/api/albums/all")
