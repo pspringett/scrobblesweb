@@ -1828,5 +1828,41 @@
         "artist": "Spaceacre",
         "album": "That Girl Ep",
         "track": "MoMo"
+    },
+    {
+        "datetime": "2026-12-30 13:19:57",
+        "artist": "Wolf Alice",
+        "album": "The Clearing",
+        "track": "Thorns"
+    },
+    {
+        "datetime": "2026-12-30 13:23:12",
+        "artist": "Wolf Alice",
+        "album": "The Clearing",
+        "track": "Bloom Baby Bloom"
+    },
+    {
+        "datetime": "2026-12-30 13:27:01",
+        "artist": "Wolf Alice",
+        "album": "The Clearing",
+        "track": "Just Two Girls"
+    },
+    {
+        "datetime": "2026-12-30 13:30:52",
+        "artist": "Wolf Alice",
+        "album": "The Clearing",
+        "track": "Leaning Against the Wall"
+    },
+    {
+        "datetime": "2026-12-30 13:35:13",
+        "artist": "Wolf Alice",
+        "album": "The Clearing",
+        "track": "Passenger Seat"
+    },
+    {
+        "datetime": "2026-12-30 13:38:07",
+        "artist": "Wolf Alice",
+        "album": "The Clearing",
+        "track": "Play It Out"
     }
 ]
