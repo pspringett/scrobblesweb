@@ -1912,5 +1912,29 @@
         "artist": "Tracey Thorn",
         "album": "A Distant Shore (Expanded Edition)",
         "track": "Too Happy"
+    },
+    {
+        "datetime": "2026-12-31 22:28:01",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Here It Comes"
+    },
+    {
+        "datetime": "2026-12-31 22:32:25",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Today's The Day"
+    },
+    {
+        "datetime": "2026-12-31 22:37:40",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Waves"
+    },
+    {
+        "datetime": "2026-12-31 22:43:50",
+        "artist": "Sennen",
+        "album": "New Quiet",
+        "track": "Something Made Me Think Of You"
     }
 ]
