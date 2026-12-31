@@ -274,6 +274,8 @@ def api_albums_rolling12(year: int, month: int, use_rank:  bool = False) -> Resp
         label: rank for rank, (label, _) in enumerate(prev.most_common(), 1)
     }
 
+    this_month = load_this_month_data()
+
     albums: list[AlbumEntry] = []
     for rank, (label, count) in enumerate(current.most_common(), 1):
         artist, album = _split_label(label)
@@ -284,7 +286,7 @@ def api_albums_rolling12(year: int, month: int, use_rank:  bool = False) -> Resp
             rank_change: Optional[int] = (prev_rank - rank) if prev_rank is not None else None
         else:
             # rank_change = calculate_rank_change(current, prev, label, year, month)
-            rank_change = calculate_rank_change2(current, prev, label, year, month)
+            rank_change = calculate_rank_change2(current, prev, this_month, label, year, month)
 
         albums.append({
             "label": label,
@@ -299,12 +301,18 @@ def api_albums_rolling12(year: int, month: int, use_rank:  bool = False) -> Resp
 
 
 def calculate_rank_change(current: Counter[str], prev: Counter[str], label: str, year: int, month: int) -> int:
-        # For the rolling 12 month we determine the following rank_changes
-        # rank_change = 0 Count has not changed
-        # rank_change = 1 Count has increased
-        # rank-change = 2 Count has decreased
-        # rank_change = 3 there has been a net increase (not coded)
-        # rank_change = 4 there has been a net decrease
+        """
+         For the rolling 12 month we determine the following rank_changes
+         rank_change = 0 Count has not changed
+         rank_change = 1 Count has increased
+         rank-change = 2 Count has decreased
+         rank_change = 3 there has been a net increase (not coded)
+         rank_change = 4 there has been a net decrease
+
+         The API between this and the display code is based on a single integer value.  This is not very clear 
+         and maintainable.  It would be better to have a more structured data type that indicates the change 
+         in a more clear way.  maybe this code could directly decide the formatting.
+        """
         rank_change = 0
         if  current[label] > prev[label]:
             # Simple case of the count going up.  This could be a net up (more listens 
@@ -329,16 +337,16 @@ def calculate_rank_change(current: Counter[str], prev: Counter[str], label: str,
         # rank_change: Optional[int] = (current[label] - prev[label]) if label in prev else 1
         return rank_change
 
-def calculate_rank_change2(current: Counter[str], prev: Counter[str], label: str, year: int, month: int) -> int:
+def calculate_rank_change2(current: Counter[str], prev: Counter[str], this_month: Counter[str], label: str, year: int, month: int) -> int:
         """
-        Just for the rolling 12 month view, cCompared to the previous 12 months we rank as follows.
+        Just for the rolling 12 month view, compared to the previous 12 months we rank as follows.
 
            rank_change = 0 Count has not changed
            rank_change = 1 Count has increased
            rank-change = 2 Count has decreased
-           rank-change = 4 is still used to indicate that count has decreaed if it has been played in the 
+           rank-change = 4 is still used to indicate that count has decreased if it has been played in the 
            current viewing month (so when viewing the last 12 months that end in July and it has been played
-           in july but the count has till gone down then we identify that specifically.
+           in july but the count has till gone down then we identify that specifically).
 
 
         But then when compared with the actual current month we indicate whether that album has been played.
@@ -368,7 +376,6 @@ def calculate_rank_change2(current: Counter[str], prev: Counter[str], label: str
         # rank_change: Optional[int] = (current[label] - prev[label]) if label in prev else 1
 
         # Determine if it has been played in the current month.            
-        this_month = load_this_month_data()
         if label in this_month:
             rank_change += 10
 
