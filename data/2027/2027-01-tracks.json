@@ -64,5 +64,29 @@
         "artist": "U2",
         "album": "Carnaval De Luz",
         "track": "Torn"
+    },
+    {
+        "datetime": "2027-01-01 22:26:18",
+        "artist": "The Waterboys",
+        "album": "This is the Sea",
+        "track": "The Whole of the Moon (2004 Remaster)"
+    },
+    {
+        "datetime": "2027-01-01 22:31:22",
+        "artist": "The Waterboys",
+        "album": "This is the Sea",
+        "track": "Spirit (2004 Remaster)"
+    },
+    {
+        "datetime": "2027-01-01 22:33:13",
+        "artist": "The Waterboys",
+        "album": "This is the Sea",
+        "track": "The Whole of the Moon (2004 Remaster)"
+    },
+    {
+        "datetime": "2027-01-01 22:38:20",
+        "artist": "The Waterboys",
+        "album": "This is the Sea",
+        "track": "Old England (2004 Remaster)"
     }
 ]
